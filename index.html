@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deryan Deal | Portfolio</title>
+  <style>
+    :root { --text:#1d1d1f; --muted:#6e6e73; --accent:#0a66c2; --card:#f5f5f7; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color:var(--text); line-height:1.6; }
+    .wrap { max-width:860px; margin:0 auto; padding:48px 24px; }
+    h1 { font-size:2.4rem; }
+    .headline { color:var(--muted); font-size:1.15rem; margin:4px 0 16px; }
+    .links a { color:var(--accent); text-decoration:none; margin-right:16px; font-weight:600; }
+    h2 { margin:48px 0 16px; font-size:1.4rem; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:16px; }
+    .card { background:var(--card); border-radius:14px; padding:20px; }
+    .card img { width:100%; border-radius:10px; margin-bottom:12px; }
+    .card h3 { margin-bottom:6px; }
+    .card p { color:var(--muted); font-size:0.95rem; }
+    .card a { color:var(--accent); font-size:0.9rem; text-decoration:none; }
+    .job { margin-bottom:16px; }
+    .job span { color:var(--muted); }
+    footer { margin-top:56px; color:var(--muted); font-size:0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- HEADER: replace with your name, headline, and links -->
+    <h1>Your Name</h1>
+    <p class="headline">Your Title | Your Main Skills</p>
+    <div class="links">
+      <a href="resume.pdf">Résumé</a>
+      <a href="https://github.com/yourusername">GitHub</a>
+      <a href="https://www.linkedin.com/in/yourprofile">LinkedIn</a>
+      <a href="mailto:you@example.com">Email</a>
+    </div>
+
+    <h2>About</h2>
+    <p>Two or three sentences about what you build and the kind of work you want.</p>
+
+    <h2>Projects</h2>
+    <div class="grid">
+      <!-- Copy this card for each project. Put images in the repo and change the src. -->
+      <div class="card">
+        <img src="project1.png" alt="Screenshot of Project One">
+        <h3>Project One</h3>
+        <p>What it does, plus one result or number.</p>
+        <a href="https://github.com/yourusername/project-one">View code →</a>
+      </div>
+      <div class="card">
+        <img src="project2.png" alt="Screenshot of Project Two">
+        <h3>Project Two</h3>
+        <p>What it does, plus one result or number.</p>
+        <a href="https://github.com/yourusername/project-two">View code →</a>
+      </div>
+      <div class="card">
+        <img src="project3.png" alt="Screenshot of Project Three">
+        <h3>Project Three</h3>
+        <p>What it does, plus one result or number.</p>
+        <a href="https://github.com/yourusername/project-three">View code →</a>
+      </div>
+    </div>
+
+    <h2>Experience</h2>
+    <div class="job"><strong>Job Title, Company</strong> <span>· Month Year – Month Year</span><br>One line on what you did.</div>
+    <div class="job"><strong>Job Title, Company</strong> <span>· Month Year – Month Year</span><br>One line on what you did.</div>
+
+    <footer>© 2026 Your Name</footer>
+  </div>
+</body>
+</html>
